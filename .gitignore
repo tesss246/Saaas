@@ -1,1 +1,44 @@
-saas
+```
+# Dependencies
+vendor/
+node_modules/
+
+# Laravel/Lumen specific
+bootstrap/cache/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+storage/logs/
+
+# Build artifacts
+dist/
+build/
+public/build/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# PHP specific
+*.php~
+```
